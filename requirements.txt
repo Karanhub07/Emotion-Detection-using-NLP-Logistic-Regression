@@ -1,0 +1,9 @@
+****Run this in your terminal or Python environment:
+
+pip freeze > requirements.txt
+
+****Or if you want to manually add only key libraries:
+pandas
+scikit-learn
+nltk
+gradio
